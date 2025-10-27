@@ -2,8 +2,10 @@ from pico2d import load_image
 
 
 class Grass:
+    image = None
     def __init__(self, y = 30):
-        self.image = load_image('grass.png')
+        if self.image is None:
+            self.image = load_image('grass.png')
         self.y = y
 
     def draw(self):
